@@ -113,7 +113,7 @@ fn run() -> Result<(), String> {
         let [chap_id]: [u8; 1] = chap_id_vec.try_into().map_err(|value: Vec<u8>| {
             format!("CHAP ID 必须为 1 字节，当前为 {} 字节", value.len())
         })?;
-        (chap_id, challenge, response   )
+        (chap_id, challenge, response)
     };
 
     println!("CHAP ID  : {chap_id:02x}");
